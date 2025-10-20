@@ -1,5 +1,13 @@
 # @wso2is/admin.actions.v1
 
+## 1.14.9
+
+### Patch Changes
+
+- Updated dependencies [[`25bd51d571bc2a321a8bb79d69a1b64ba63ec038`](https://github.com/wso2/identity-apps/commit/25bd51d571bc2a321a8bb79d69a1b64ba63ec038)]:
+  - @wso2is/admin.organizations.v1@2.27.9
+  - @wso2is/admin.core.v1@2.49.91
+
 ## 1.14.8
 
 ### Patch Changes
